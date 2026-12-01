@@ -82,3 +82,7 @@ Bunny Life es una plataforma web profesional diseñada para gestionar y visualiz
 
 ### Nueva Página
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/63f36283-818e-43ad-a7db-86884036b94f" />
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Se conserva la licencia y los permisos de uso ya publicados. [Alcance y condiciones](AUTORIA.md).
